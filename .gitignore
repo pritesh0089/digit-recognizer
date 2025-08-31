@@ -9,10 +9,7 @@ env/
 .env
 .env*/
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Kaggle / ML training outputs
+# Training outputs
 runs/
 *.pt
 *.pth
@@ -20,19 +17,13 @@ runs/
 *.ckpt
 *.bin
 *.h5
-*.log
-*.jsonl
 
-# Large datasets (raw/processed)
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets / large files
 *.csv
 *.tsv
 *.parquet
 *.zip
 *.gz
-
-# Images/artifacts
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.tiff
