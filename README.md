@@ -1,4 +1,4 @@
-# Digit Classifier — Baseline + CNN (Step 2)
+# Digit Classifier — Logistic Regression/MLP/CNN 
 Quickstart for CSV MNIST-like digits with logistic regression, MLP, and DigitRes-Small CNN.
 
 ## Install
