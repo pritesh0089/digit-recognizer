@@ -1,0 +1,21 @@
+{
+  "data_csv": "C:\\Users\\ASUS\\Desktop\\Projects\\Kaggle Competitions\\Digit Recognizer\\data\\train.csv",
+  "no_header": false,
+  "val_size": 4200,
+  "seed": 42,
+  "batch_size": 256,
+  "epochs": 40,
+  "lr": 0.003,
+  "weight_decay": 0.0005,
+  "model": "cnn",
+  "label_smoothing": 0.05,
+  "warmup_epochs": 0,
+  "use_aug": true,
+  "no_ema": false,
+  "tta": true,
+  "device": "cuda",
+  "train_size": 37800,
+  "mean": 0.13102146983146667,
+  "std": 0.30853334069252014,
+  "steps_per_epoch": 148
+}

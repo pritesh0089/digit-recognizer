@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+.env*/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Kaggle / ML training outputs
+runs/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.bin
+*.h5
+*.log
+*.jsonl
+
+# Large datasets (raw/processed)
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.gz
+
+# Images/artifacts
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
