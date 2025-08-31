@@ -11,12 +11,11 @@ env/
 
 # Training outputs
 runs/
+data/
 *.pt
-*.pth
-*.onnx
-*.ckpt
-*.bin
-*.h5
+*.png
+*.json
+*.csv
 
 # Jupyter
 .ipynb_checkpoints/
